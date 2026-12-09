@@ -77,3 +77,4 @@ __pycache__/
 .aws/
 credentials
 config
+.scratch/
