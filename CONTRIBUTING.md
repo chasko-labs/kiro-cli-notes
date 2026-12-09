@@ -97,9 +97,9 @@ the same in every repo, for people and agents:
 - runs a script this repo does not hold, documented in the README; read that script before you run it: `./scripts/setup.sh` (README.md:53)
 - in `knowledge-base/mcp-server/`, setup or build, documented in the README: `npm install && npm run build` (README.md:61)
 - setup or build, documented in the README: `npm install && node export-knowledge.js` (README.md:68)
-- runs a script this repo does not hold, documented in the README; read that script before you run it: `./start-server.sh` (README.md:74)
+- setup or build, documented in the README: `./start-server.sh` (README.md:74)
 - in `agent-reorganization/`, test: `npm test` (agent-reorganization/package.json:5)
-- in `agent-reorganization/`, in `agent-reorganization/`, runs a script this repo does not hold, documented in its README; read that script before you run it: `./setup-agent-reorganization.sh` (agent-reorganization/README.md:16)
+- in `agent-reorganization/`, in `agent-reorganization/`, may change a live system, documented in its README; run it only when the task asks for that change: `./setup-agent-reorganization.sh` (agent-reorganization/README.md:16)
 - in `knowledge-base/export-pipeline/`, test: `npm test` (knowledge-base/export-pipeline/package.json:8)
 - the README and other docs in this repo may name more commands than this list. read the section that matches the task before running one
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
